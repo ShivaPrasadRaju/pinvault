@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>PinVault</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="common.js" defer></script>
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <header>
+    <img src="icons/pinvault.svg" alt="" width="24" height="24">
+    <h1>PinVault</h1>
+    <span class="free">FREE</span>
+    <span id="version"></span>
+  </header>
+  <main>
+    <section aria-live="polite" aria-atomic="true">
+      <div class="summary">
+        <div class="grid" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="identity">
+          <h2 id="name">Checking this tab…</h2>
+          <div class="meta"><span id="count"></span><span id="age"></span></div>
+        </div>
+        <span id="status" hidden></span>
+      </div>
+      <div class="details">
+        <span id="message">Looking for a Pinterest board in your current tab.</span>
+        <div id="meter" hidden>
+          <progress id="bar" aria-label="Progress" max="100"></progress>
+          <strong id="percent"></strong>
+        </div>
+        <button class="link" id="retry" hidden>Retry Failed</button>
+      </div>
+    </section>
+    <div class="buttons">
+      <button class="raised primary" id="copy" disabled>
+        <svg viewBox="0 0 18 18" aria-hidden="true"><rect x="6" y="6" width="10" height="10" rx="1.9"/><path d="M6 12H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2"/></svg>
+        Copy to Figma
+      </button>
+      <button class="raised" id="zip" disabled>
+        <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2v10m-4-4 4 4 4-4M3 16h12"/></svg>
+        Download ZIP
+      </button>
+      <button class="raised" id="pdf" disabled>Download PDF</button>
+    </div>
+    <div class="links">
+      <button class="link" id="scan" disabled>Extract again</button>
+      <button class="link" id="pick" disabled>Pick specific pins</button>
+    </div>
+  </main>
+  <footer><span>Free forever · Unlimited pins</span><strong>All features unlocked</strong></footer>
+</body>
+</html>

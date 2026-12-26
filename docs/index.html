@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PinVault – Free Pinterest Board Downloader for Chrome &amp; Brave</title>
+  <meta name="description" content="Download a Pinterest board as a ZIP or PDF, save selected pins, or copy a moodboard to Figma. PinVault is a free Chrome and Brave extension with no daily limits.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://shivaprasadraju.github.io/pinvault/">
+  <link rel="icon" href="pinvault.svg" type="image/svg+xml">
+  <link rel="preload" href="SpaceGrotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PinVault">
+  <meta property="og:title" content="PinVault – Free Pinterest Board Downloader">
+  <meta property="og:description" content="Save your Pinterest boards as ZIP files, PDFs or moodboards for Figma. Free for Chrome and Brave.">
+  <meta property="og:url" content="https://shivaprasadraju.github.io/pinvault/">
+  <meta property="og:image" content="https://shivaprasadraju.github.io/pinvault/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="PinVault for Chrome and Brave with a preview of the Pinterest board export options">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PinVault – Free Pinterest Board Downloader">
+  <meta name="twitter:description" content="Save Pinterest boards as ZIP files, PDFs or moodboards for Figma in Chrome and Brave.">
+  <meta name="twitter:image" content="https://shivaprasadraju.github.io/pinvault/preview.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "PinVault",
+    "url": "https://shivaprasadraju.github.io/pinvault/",
+    "description": "Free Pinterest board downloader for Chrome and Brave with ZIP, PDF and PNG moodboard exports.",
+    "applicationCategory": "BrowserApplication",
+    "operatingSystem": "Windows, macOS, Linux",
+    "softwareVersion": "1.0.0",
+    "browserRequirements": "Desktop Chrome 116 or newer, or a corresponding Brave release",
+    "downloadUrl": "https://github.com/ShivaPrasadRaju/pinvault/releases/download/v1.0.0/PinVault-1.0.0.zip",
+    "screenshot": "https://shivaprasadraju.github.io/pinvault/pinvault-popup.png",
+    "image": "https://shivaprasadraju.github.io/pinvault/preview.png",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="./"><img width="35" height="35" src="pinvault.svg" alt="">PinVault</a>
+    <nav aria-label="Main">
+      <a href="#install">Install</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://github.com/ShivaPrasadRaju/pinvault">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main>
+    <div class="hero wrap">
+      <div class="intro">
+        <p class="eyebrow"><span>Free</span> For Chrome &amp; Brave</p>
+        <h1>Pinterest board <em>downloader</em></h1>
+        <p class="lead">Save a board as a ZIP or PDF, pick individual pins, or copy a moodboard to Figma. PinVault collects pins and builds the files in your browser.</p>
+        <div class="actions">
+          <a class="button" href="https://github.com/ShivaPrasadRaju/pinvault/releases/download/v1.0.0/PinVault-1.0.0.zip">
+            <svg aria-hidden="true" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v11m-5-5 5 5 5-5M3 18h14"/></svg>
+            Download PinVault
+          </a>
+          <a class="guide" href="#install">How to install <span aria-hidden="true">↓</span></a>
+        </div>
+        <p class="small">Version 1.0.0 · ZIP for desktop browsers</p>
+      </div>
+      <div class="demo">
+        <img src="pinvault-popup.png" width="432" height="432" fetchpriority="high" alt="PinVault popup with an example board and buttons to copy to Figma, download ZIP or download PDF">
+      </div>
+    </div>
+    <section id="install" aria-labelledby="install-title">
+      <div class="wrap">
+        <h2 id="install-title">How to install PinVault</h2>
+        <ol>
+          <li><h3>Extract the ZIP</h3><p>Download <a href="https://github.com/ShivaPrasadRaju/pinvault/releases/download/v1.0.0/PinVault-1.0.0.zip">PinVault-1.0.0.zip</a>. Extract it to a folder you can keep on your computer.</p></li>
+          <li><h3>Open Extensions</h3><p>Enter <code>chrome://extensions</code> or <code>brave://extensions</code> in the address bar. Turn on <strong>Developer mode</strong>.</p></li>
+          <li><h3>Load the folder</h3><p>Click <strong>Load unpacked</strong> and select the folder containing <code>manifest.json</code>. Pin PinVault to your toolbar.</p></li>
+        </ol>
+      </div>
+    </section>
+    <section class="wrap guide-block" aria-labelledby="start">
+      <h2 id="start">How to download a Pinterest board</h2>
+      <p>Open a board and click <strong>PinVault</strong> in the toolbar. Keep the tab open while the extension scrolls through the board and counts unique pins. Click <strong>Download ZIP</strong> to save the available images and videos to your Downloads folder.</p>
+      <p>For a smaller collection, choose <strong>Pick specific pins</strong>, tick the pins on the board and click <strong>Download selected</strong>. You can close the popup while the download runs.</p>
+    </section>
+    <section class="wrap questions" id="faq" aria-labelledby="questions">
+      <h2 id="questions">Frequently asked questions</h2>
+      <details>
+        <summary>Is PinVault free?</summary>
+        <p>Yes. PinVault has no subscriptions, ads or daily quotas. Large boards still need enough memory and disk space on your device.</p>
+      </details>
+      <details>
+        <summary>Why did only part of my board download?</summary>
+        <p>Pinterest may show only some pins when you’re signed out. PinVault marks partial scans and can only save content your browser can access. Check your Pinterest access and click <strong>Extract again</strong>. Use <strong>Retry Failed</strong> for individual files that failed during export.</p>
+      </details>
+      <details>
+        <summary>Does it preserve image quality and video files?</summary>
+        <p>ZIP export tries original images first and preserves the downloaded bytes. It uses the largest available direct MP4 for videos. Some pins only expose a still image.</p>
+      </details>
+      <details>
+        <summary>How do I export a board to PDF or Figma?</summary>
+        <p><strong>Download PDF</strong> creates a document with one pin per page. <strong>Copy to Figma</strong> puts a single PNG moodboard on your clipboard. Open Figma and paste with Ctrl+V or Cmd+V.</p>
+      </details>
+      <details>
+        <summary>Where does PinVault process my pins?</summary>
+        <p>PinVault fetches board data and files from Pinterest, then processes them locally. It has no backend, tracking or PinVault account. A private board requires an existing Pinterest session with access.</p>
+      </details>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>PinVault is independent of Pinterest.</span>
+    <a href="https://github.com/ShivaPrasadRaju/pinvault#privacy-and-permissions">Permissions</a>
+    <a href="https://github.com/ShivaPrasadRaju/pinvault/releases">Releases</a>
+    <a href="https://github.com/ShivaPrasadRaju/pinvault/issues">Support</a>
+  </footer>
+</body>
+</html>

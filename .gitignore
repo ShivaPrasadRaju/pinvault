@@ -1,0 +1,8 @@
+# Local release bundles are published through GitHub Releases.
+/PinVault-*.zip
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
